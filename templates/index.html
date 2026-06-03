@@ -1,0 +1,82 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>在线预测推荐系统</title>
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+<link href="/static/css/default.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<!-- start header -->
+<div id="header">
+	<div id="logo">
+		<h1>在线预测推荐系统</h1>
+		<h2>基础软件国家工程研究中心-互联网软件技术实验室</h2>
+	</div>
+</div>
+<!-- end header -->
+
+<!-- start page -->
+<div id="page">
+	<!-- start content -->
+	<div id="content">
+		<div class="post">
+			<h2 class="title"><b>文件上传</h2>
+			<p class="date">NO.<b>01</b></p>
+			<div class="entry">
+            <form action="http://iresearch.free.ngrok.cc/iot/upload" enctype='multipart/form-data' method='POST'>
+            <input type="file" name="file">
+            <input type="submit" value="上传">
+            </form>
+			<p>操作提示：上传文件名必须为:pred_set.csv，否则系统无法读取文件！</p>
+			<p></p>
+			</div>
+		    </div>
+		    <div class="post">
+			<h2 class="title"><b>预测推荐</h2>
+			<p class="date">NO.<b>02</b></p>
+            <ul>
+            <li><a href="iot/predict_end"><h3>>>>预测推荐</h3></a></li>
+            </ul>
+		    </div>
+			<div class="post">
+			<h2 class="title"><b>查看结果</h2>
+			<p class="date">NO.<b>03</b></p>
+
+            <ul>
+            <li><a href="iot/display/id"><h3>>>>查看结果</h3></a></li>
+            </ul>
+			{% extends "base.html"%}
+			<p></p>
+			</div>
+	</div>
+	<!-- end content -->
+	<!-- start sidebar -->
+	<div id="sidebar">
+		<ul>
+			<li>
+				<h2><strong>在线预测推荐</strong>系统使用说明</h2>
+				<ul>
+					<li><a href="http://124.16.141.172/iot/index.html">>>>在线预测推荐系统使用说明</a></li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+	<!-- end sidebar -->
+	<div style="clear: both;">&nbsp;</div>
+</div>
+<!-- end page -->
+<!-- start footer -->
+<div id="footer">
+	<div id="footer-menu">
+		<ul>
+		<li><a href="http://spsy.gdfda.gov.cn/">查询链接：广东食品溯源</a></li>
+		</ul>
+	</div>
+	<p id="legal">(c) 2018 ISCAS</p>
+</div>
+<!-- end footer -->
+<div style="display:none"><script src='http://v7.cnzz.com/stat.php?id=155540&web_id=155540' language='JavaScript' charset='gb2312'></script></div></body>
+</html>
+<span style="display:none;"><a href="http://sc.chinaz.com" title="http://sc.chinaz.com">http://sc.chinaz.com</a></span>

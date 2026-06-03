@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="UTF-8">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to iResearch!</title>
+</head>
+<body>
+<h1>在线预测推荐系统</h1>
+<h3>1、文件上传（文件名：pred_set.csv）</h3>
+    <form action="" enctype='multipart/form-data' method='POST'>
+        <input type="file" name="file">
+        <input type="submit" value="上传">
+    </form>
+<h3>2、预测推荐</h3>
+<ul>
+<li><a href="iot/predict_end"><h3>>>>预测推荐</h3></a></li>
+</ul>
+<h3>3、查看推荐Top3</h3>
+<ul>
+<li><a href="iot/display/id"><h3>>>>查看推荐Top3</h3></a></li>
+</ul>
+{% extends "base.html"%}
+</body>
+</html>
